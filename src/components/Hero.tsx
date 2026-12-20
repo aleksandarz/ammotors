@@ -18,8 +18,8 @@ export default function Hero() {
           </h1>
           <div className="mx-auto mt-4 h-px w-16 bg-accent lg:mx-0" />
           <p className="mx-auto mt-4 max-w-md text-sm leading-relaxed text-neutral-600 sm:text-base lg:mx-0">
-            AM Motors donosi pažljivo odabrana vozila iz otkupa i uvoza, uz
-            proveren kvalitet i potpunu podršku kroz ceo proces kupovine.
+            AM Motors donosi pažljivo odabrana vozila iz otkupa i uslužne prodaje,
+            uz proveren kvalitet i potpunu podršku kroz ceo proces kupovine.
           </p>
         </div>
 
@@ -31,10 +31,10 @@ export default function Hero() {
             Otkup vozila
           </Link>
           <Link
-            href="/#uvoz-vozila"
+            href="/#usluzna-prodaja"
             className="inline-flex h-12 items-center justify-center rounded-full border border-neutral-300 px-8 text-xs font-medium tracking-[0.15em] text-neutral-800 uppercase transition-colors hover:border-accent hover:text-accent"
           >
-            Uvoz vozila
+            Uslužna prodaja
           </Link>
         </div>
       </div>

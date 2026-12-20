@@ -99,7 +99,7 @@ export default function Footer() {
 
         <p className="max-w-2xl text-xs leading-relaxed text-neutral-400">
           Ponuda vozila i cene su informativnog karaktera i podložne su
-          izmenama. Za detaljne informacije o vozilima iz prodaje i uvoza
+          izmenama. Za detaljne informacije o vozilima iz prodaje
           obratite nam se putem telefona ili kontakt forme.
         </p>
 
@@ -112,10 +112,10 @@ export default function Footer() {
               Otkup vozila
             </Link>
             <Link
-              href="/#uvoz-vozila"
+              href="/#usluzna-prodaja"
               className="text-xs font-medium tracking-[0.15em] text-neutral-400 uppercase hover:text-accent"
             >
-              Uvoz vozila
+              Uslužna prodaja
             </Link>
           </nav>
 
