@@ -1,13 +1,10 @@
-import Header from "@/components/Header";
 import Hero from "@/components/Hero";
 import AboutSection from "@/components/AboutSection";
 import SplitFeatureSection from "@/components/SplitFeatureSection";
-import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
     <>
-      <Header />
       <main className="flex-1">
         <Hero />
         <AboutSection />
@@ -32,7 +29,6 @@ export default function Home() {
           imagePosition="right"
         />
       </main>
-      <Footer />
     </>
   );
 }
