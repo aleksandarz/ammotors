@@ -10,12 +10,12 @@ const montserrat = Montserrat({
 });
 
 const description =
-  "AM Motors iz Beograda: otkup, prodaja i uvoz vozila iz inostranstva. Brza i realna procena, isplata odmah, uvoz po narudžbini iz Evrope.";
+  "AM Motors iz Beograda: otkup i uslužna prodaja vozila. Brza i realna procena, isplata odmah.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: `${siteName} — Otkup, prodaja i uvoz vozila`,
+    default: `${siteName} — Otkup i uslužna prodaja vozila`,
     template: `%s | ${siteName}`,
   },
   description,
@@ -23,8 +23,7 @@ export const metadata: Metadata = {
     "otkup vozila",
     "otkup automobila",
     "prodaja vozila",
-    "uvoz vozila",
-    "uvoz automobila iz Nemačke",
+    "uslužna prodaja vozila",
     "AM Motors",
     "auto otkup Beograd",
   ],
@@ -39,7 +38,7 @@ export const metadata: Metadata = {
     locale: "sr_RS",
     url: "/",
     siteName,
-    title: `${siteName} — Otkup, prodaja i uvoz vozila`,
+    title: `${siteName} — Otkup i uslužna prodaja vozila`,
     description,
     images: [
       {
@@ -52,7 +51,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: `${siteName} — Otkup, prodaja i uvoz vozila`,
+    title: `${siteName} — Otkup i uslužna prodaja vozila`,
     description,
     images: ["/images/otkup-prodaja.jpg"],
   },

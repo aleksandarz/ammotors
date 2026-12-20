@@ -19,13 +19,13 @@ export default function Home() {
           imagePosition="left"
         />
         <SplitFeatureSection
-          id="uvoz-vozila"
-          title={["UVOZ VOZILA"]}
-          description="Pored otkupa i prodaje, bavimo se i uvozom vozila iz Evrope, prvenstveno iz Nemačke. U dogovoru s vama pronalazimo vozilo koje odgovara vašim željama i budžetu i sprovodimo vas kroz ceo proces – od odabira i kupovine, preko uvoza, sve do dostavljanja vozila na vašu kućnu adresu."
+          id="usluzna-prodaja"
+          title={["USLUŽNA PRODAJA VOZILA"]}
+          description="Prodajemo vaše vozilo umesto vas. Vozilo preuzimamo na prodaju, radimo procenu i određujemo realnu cenu, oglašavamo ga, odgovaramo na pozive kupaca i vodimo ceo proces do potpisivanja ugovora i isplate. Vi ne gubite vreme na oglase i razgledanja, a vozilo se prodaje po tržišnoj ceni."
           ctaLabel="Saznajte više"
           ctaHref="/#kontakt"
           imageSrc="/images/uvoz-vozila.jpg"
-          imageAlt="Uvoz vozila u AM Motors"
+          imageAlt="Uslužna prodaja vozila u AM Motors"
           imagePosition="right"
         />
       </main>

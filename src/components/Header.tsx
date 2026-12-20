@@ -5,7 +5,7 @@ import { useState } from "react";
 
 const leftLinks = [
   { href: "/#otkup-prodaja", label: "Otkup vozila" },
-  { href: "/#uvoz-vozila", label: "Uvoz vozila" },
+  { href: "/#usluzna-prodaja", label: "Uslužna prodaja" },
 ];
 
 const rightLinks = [

@@ -28,8 +28,8 @@ export default function AboutSection() {
         </h2>
         <div className="mx-auto mt-4 h-px w-16 bg-accent" />
         <p className="mt-6 text-sm leading-relaxed text-neutral-600 sm:text-base">
-          AM Motors je specijalizovan za otkup, prodaju i uvoz vozila iz
-          inostranstva. Naš tim čine profesionalci sa dugogodišnjim
+          AM Motors je specijalizovan za otkup i uslužnu prodaju vozila.
+          Naš tim čine profesionalci sa dugogodišnjim
           iskustvom u auto-industriji, koji poznaju tržište, procedure i
           ono što je klijentima najvažnije – sigurnu i korektnu saradnju.
         </p>
