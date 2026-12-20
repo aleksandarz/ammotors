@@ -1,0 +1,197 @@
+/* Crna pozadina i kad korisnik "povuče" stranicu na iPhone-u (overscroll) */
+:global(html):has(.page) {
+  background-color: #000;
+}
+
+.page {
+  /* Širina auta – jedna vrednost koju koriste i slika i prostor ispod dugmadi */
+  --car-width: min(118vw, 720px);
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+  overflow: hidden;
+  background-color: #000;
+  color: #fff;
+}
+
+.content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 480px;
+  margin-inline: auto;
+  padding: 64px 24px 0;
+}
+
+/* ---------- Logo i tekst ---------- */
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  animation: fade-up 600ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.logo {
+  width: 104px;
+  height: auto;
+}
+
+.title {
+  margin: 20px 0 0;
+  /* letter-spacing dodaje razmak i iza poslednjeg slova; ovo ga poravnava da tekst bude tačno u sredini */
+  padding-inline-start: 0.28em;
+  font-size: 1.25rem;
+  font-weight: 500;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.tagline {
+  margin: 8px 0 0;
+  font-size: 0.9375rem;
+  color: rgb(255 255 255 / 0.62);
+}
+
+.divider {
+  margin-inline: 0.6em;
+  color: rgb(255 255 255 / 0.3);
+}
+
+/* ---------- Dugmad ---------- */
+
+.links {
+  display: grid;
+  gap: 14px;
+  margin: 36px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  animation: fade-up 600ms cubic-bezier(0.16, 1, 0.3, 1) both;
+  animation-delay: calc(120ms + var(--i, 0) * 70ms);
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 0 24px;
+  border-radius: 999px;
+  background-color: #fff;
+  color: #000;
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition:
+    transform 120ms ease,
+    background-color 120ms ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Telefon nema hover, zato dugme reaguje na dodir */
+.button:active {
+  transform: scale(0.97);
+  background-color: #e6e6e6;
+}
+
+.button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+/* ---------- Auto ---------- */
+
+.carStage {
+  position: relative;
+  flex: 1 0 auto;
+  /* Čuva mesto za vidljivi deo auta, da auto nikad ne prekrije dugmad */
+  min-height: calc(var(--car-width) * 0.66);
+  margin-top: 16px;
+}
+
+/* Blagi sjaj iza auta daje dubinu belom autu na crnoj pozadini */
+.carStage::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--car-width) * -0.15);
+  bottom: calc(var(--car-width) * -0.35);
+  width: calc(var(--car-width) * 1.05);
+  aspect-ratio: 1;
+  background: radial-gradient(closest-side, rgb(255 255 255 / 0.13), transparent);
+  pointer-events: none;
+}
+
+.car {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: var(--car-width);
+  /* Tailwind reset stavlja img { max-width: 100% }, što bi smanjilo auto */
+  max-width: none;
+  height: auto;
+  /* Pomera auto van ekrana: levo za 30% i dole za 12% njegove veličine */
+  translate: -30% 12%;
+  animation: car-in 1100ms cubic-bezier(0.16, 1, 0.3, 1) 250ms both;
+  pointer-events: none;
+  user-select: none;
+}
+
+@keyframes car-in {
+  from {
+    opacity: 0;
+    transform: translate(-14%, 10%) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Niski ekrani (npr. iPhone SE): manji auto i gušći raspored, da sve stane bez skrolovanja */
+@media (max-height: 720px) {
+  .page {
+    --car-width: min(100vw, 560px);
+  }
+
+  .content {
+    padding-top: 28px;
+  }
+
+  .links {
+    gap: 12px;
+    margin-top: 28px;
+  }
+
+  .button {
+    min-height: 52px;
+  }
+
+  .carStage {
+    margin-top: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header,
+  .item,
+  .car {
+    animation: none;
+  }
+}
