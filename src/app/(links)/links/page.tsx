@@ -15,7 +15,16 @@ const dmSans = DM_Sans({
 export const metadata: Metadata = {
   title: "AM Motors | Linkovi",
   description: "Otkup vozila | Uslužna prodaja",
+  alternates: {
+    canonical: "/links",
+  },
   openGraph: {
+    title: "AM Motors",
+    description: "Otkup vozila | Uslužna prodaja",
+    url: "/links",
+  },
+  twitter: {
+    card: "summary_large_image",
     title: "AM Motors",
     description: "Otkup vozila | Uslužna prodaja",
   },
