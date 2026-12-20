@@ -164,6 +164,23 @@
   }
 }
 
+/* Telefoni: manji logo, a naslov i tagline su srazmerno smanjeni */
+@media (max-width: 610px) {
+  .logo {
+    width: 80px;
+  }
+
+  .title {
+    margin-top: 16px;
+    font-size: 1rem;
+  }
+
+  .tagline {
+    margin-top: 6px;
+    font-size: 0.8125rem;
+  }
+}
+
 /* Niski ekrani (npr. iPhone SE): manji auto i gušći raspored, da sve stane bez skrolovanja */
 @media (max-height: 720px) {
   .page {
